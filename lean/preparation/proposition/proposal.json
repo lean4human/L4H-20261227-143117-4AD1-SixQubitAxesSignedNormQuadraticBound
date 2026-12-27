@@ -1,0 +1,82 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$x_1,\\ldots,x_6\\in\\mathbb R^3$",
+      "id": "claim-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ,\n    2 * lengthSum x ^ 2 + 3 * quadSum x ≤ 9 * biggest x ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$2L^2+3Q\\le9M^2$",
+      "id": "claim-2",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ,\n    2 * lengthSum x ^ 2 + 3 * quadSum x ≤ 9 * biggest x ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+  "reading": {
+    "en": {
+      "contribution": "Compared with the total-length bound alone, this inequality measures the contribution from the sum of squared lengths.",
+      "credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+      "motivation": "Quadratic signed-sum bound for six Bloch vectors",
+      "statement": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$.",
+      "title": "Quadratic signed-sum bound for six Bloch vectors"
+    },
+    "zh": {
+      "contribution": "在总长度之外纳入长度平方和，从而约束任意六向量的最大带符号和。",
+      "credit": "Ion Nechita 与 Monique Laurent，2026 年 12 月关于最不相容二元量子比特测量的预印本，arXiv 第一版。",
+      "motivation": "六个布洛赫向量的带符号和二次界",
+      "statement": "任意六个向量都满足 $2L^2+3Q\\le9M^2$。",
+      "title": "六个布洛赫向量的带符号和二次界"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-143117-4AD1-SixQubitAxesSignedNormQuadraticBound",
+  "review_scope": {
+    "boundary_cases": "The zero family gives equality. For one unit vector and five zero vectors, the left hand side is five and the right hand side is nine.",
+    "correspondence": {
+      "conclusion": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$.",
+      "correspondence": "Compared with the total-length bound alone, this inequality measures the contribution from the sum of squared lengths.",
+      "definitions": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+      "hypotheses": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+      "reviewer": "site-review-2HtJ8osqwaFG3XPM24tSEn5eE1Kz2wuyLS0Cmb-jaDg",
+      "scope": "Section 5, Theorem 5.3, equation 5.8, page 17",
+      "source_statement": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$."
+    },
+    "dependencies": "The author proof uses the two-thirds contraction and the fixed dimension three.",
+    "domains": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+    "nonvacuity": "The zero family gives equality. For one unit vector and five zero vectors, the left hand side is five and the right hand side is nine.",
+    "preparer": "site-publication-eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+    "reviewer": "site-review-2HtJ8osqwaFG3XPM24tSEn5eE1Kz2wuyLS0Cmb-jaDg",
+    "source_sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
+    "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ion Nechita",
+      "Monique Laurent"
+    ],
+    "locator": "Section 5, Theorem 5.3, equation 5.8, page 17",
+    "path": "README.md",
+    "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+    "revision": "eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+    "sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e"
+  },
+  "source_digest": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
+  "sources": {
+    "README.md": {
+      "sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef vdot (u v : Fin 3 → ℝ) : ℝ := ∑ k, u k * v k\nnoncomputable def vlen (u : Fin 3 → ℝ) : ℝ := Real.sqrt (vdot u u)\ndef sgn (b : Bool) : ℝ := if b then 1 else -1\ndef vsum {g : ℕ} (x : Fin g → Fin 3 → ℝ) (e : Fin g → Bool) : Fin 3 → ℝ :=\n  fun k => ∑ i, sgn (e i) * x i k\nnoncomputable def biggest {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  Finset.univ.sup' ⟨fun _ => false, Finset.mem_univ _⟩ (fun e => vlen (vsum x e))\nnoncomputable def lengthSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vlen (x i)\ndef quadSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vdot (x i) (x i)\ndef frame {g : ℕ} (v : Fin g → Fin 3 → ℝ) (ell : Fin g → ℝ) :\n    Matrix (Fin 3) (Fin 3) ℝ :=\n  fun k l => ∑ i, ell i * v i k * v i l\ndef cut {g : ℕ} (C : Matrix (Fin g) (Fin g) ℝ) : Prop :=\n  ∃ w : (Fin g → Bool) → ℝ, (∀ s, 0 ≤ w s) ∧ (∑ s, w s) = 1 ∧\n    ∀ i j, C i j = ∑ s, w s * sgn (s i) * sgn (s j)\ndef corr {g r : ℕ} (v : Fin g → Fin r → ℝ) : Matrix (Fin g) (Fin g) ℝ :=\n  fun i j => ∑ k, v i k * v j k\ndef wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ,\n    2 * lengthSum x ^ 2 + 3 * quadSum x ≤ 9 * biggest x ^ 2\n",
+    "state": "preparing",
+    "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d"
+  },
+  "target_id": "proposition"
+}

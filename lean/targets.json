@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d",
-      "source": {
-        "revision": "eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
-        "path": "README.md",
-        "sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
-        "authors": [
-          "Ion Nechita",
-          "Monique Laurent"
-        ],
-        "locator": "Section 5, Theorem 5.3, equation 5.8, page 17",
-        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
-      },
       "reading": {
         "en": {
           "statement": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$.",
@@ -36,7 +23,44 @@
           "title": "六个布洛赫向量的带符号和二次界",
           "value": "在总长度之外纳入长度平方和，从而约束任意六向量的最大带符号和。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The zero family gives equality. For one unit vector and five zero vectors, the left hand side is five and the right hand side is nine.",
+        "correspondence": {
+          "conclusion": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$.",
+          "correspondence": "Compared with the total-length bound alone, this inequality measures the contribution from the sum of squared lengths.",
+          "definitions": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+          "hypotheses": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+          "reviewer": "site-review-2HtJ8osqwaFG3XPM24tSEn5eE1Kz2wuyLS0Cmb-jaDg",
+          "scope": "Section 5, Theorem 5.3, equation 5.8, page 17",
+          "source_statement": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$."
+        },
+        "dependencies": "The author proof uses the two-thirds contraction and the fixed dimension three.",
+        "domains": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+        "evidence": {
+          "audit_sha256": "a7418053f5864d2925452e972f686bbca4d32be4b9f4b4a77bf7795cf657d053",
+          "owner_pull_request": 1,
+          "proposal_sha256": "594632b6eb503cd42f1ea5535732181fd5313dee903f1258cacf77ec38e42cbf"
+        },
+        "nonvacuity": "The zero family gives equality. For one unit vector and five zero vectors, the left hand side is five and the right hand side is nine.",
+        "preparer": "site-publication-eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+        "reviewer": "site-review-2HtJ8osqwaFG3XPM24tSEn5eE1Kz2wuyLS0Cmb-jaDg",
+        "source_sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
+        "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d"
+      },
+      "source": {
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Theorem 5.3, equation 5.8, page 17",
+        "path": "README.md",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+        "revision": "eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+        "sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e"
+      },
+      "state": "ready",
+      "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d"
     }
   }
 }

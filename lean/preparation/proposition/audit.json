@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All six vectors may vanish, giving equality zero=zero. Partial zero tuples, repeated vectors and lower-dimensional spans are included. Squaring the maximum does not select a different sign family because all lengths are nonnegative.",
+      "clause": "claim-1",
+      "conclusion": "The quadratic comparison is required on all these configurations, including degenerate spans and zero entries, with quantities computed from those same vectors.",
+      "definitions": "The Euclidean squared length is vdot(x_i,x_i), and the length is its nonnegative square root. biggest ranges over every Boolean sign choice, so it is exactly the maximum of all 64 signed-sum lengths.",
+      "dependencies": "All six-vector configurations: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The proof specializes the admissible contraction from Lemma5.2 and the weighted and rank estimates of Theorem5.1.",
+      "hypotheses": "Only the six-vector and three-coordinate domains are imposed. The length sum, squared-length sum and signed-sum maximum are computed from the same tuple, without normalization assumptions.",
+      "nonvacuity": "The source tetrahedral construction has L^2=18/5, Q=3/5 and M^2=1; direct 64-sign enumeration confirms 2L^2+3Q=9. Thus a nonzero tuple attains the bound.",
+      "quantifiers": "Every function from Fin6 to real coordinate triples is admitted. The source arbitrary-vector domain has no hidden unit or nonzero restriction.",
+      "scope_and_credit": "Theorem5.3, equation5.8 on PDF page17, is the exact quadratic inequality of Nechita and Laurent. Their proof derives it from the contraction and weighted-frame estimate, not from a unit-vector-only assertion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All six vectors may vanish, giving equality zero=zero. Partial zero tuples, repeated vectors and lower-dimensional spans are included. Squaring the maximum does not select a different sign family because all lengths are nonnegative.",
+      "clause": "claim-2",
+      "conclusion": "The exact conclusion is two times L squared plus three times Q at most nine times M squared. Direct substitution of the tetrahedral data gives equality at nine.",
+      "definitions": "The Euclidean squared length is vdot(x_i,x_i), and the length is its nonnegative square root. biggest ranges over every Boolean sign choice, so it is exactly the maximum of all 64 signed-sum lengths.",
+      "dependencies": "Exact strengthened quadratic bound: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The proof specializes the admissible contraction from Lemma5.2 and the weighted and rank estimates of Theorem5.1.",
+      "hypotheses": "Only the six-vector and three-coordinate domains are imposed. The length sum, squared-length sum and signed-sum maximum are computed from the same tuple, without normalization assumptions.",
+      "nonvacuity": "The source tetrahedral construction has L^2=18/5, Q=3/5 and M^2=1; direct 64-sign enumeration confirms 2L^2+3Q=9. Thus a nonzero tuple attains the bound.",
+      "quantifiers": "For each arbitrary sextuple, the conclusion is the source coefficient comparison between L squared, Q and M squared.",
+      "scope_and_credit": "Theorem5.3, equation5.8 on PDF page17, is the exact quadratic inequality of Nechita and Laurent. Their proof derives it from the contraction and weighted-frame estimate, not from a unit-vector-only assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "594632b6eb503cd42f1ea5535732181fd5313dee903f1258cacf77ec38e42cbf",
+  "repository": "lean4human/L4H-20261227-143117-4AD1-SixQubitAxesSignedNormQuadraticBound",
+  "reviewer_operation": "site-review-2HtJ8osqwaFG3XPM24tSEn5eE1Kz2wuyLS0Cmb-jaDg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Both the universal arbitrary-vector domain and the exact coefficients on the three scalar quantities are checked. The definitions use the Euclidean length and the full sign cube; they do not replace Q by L squared or assume the conclusion through a tight-frame premise. The zero and repeated-vector boundaries remain inside the proposition.",
+  "source_digest": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
+  "target_id": "proposition"
+}
