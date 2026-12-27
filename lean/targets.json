@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4AD1-SixQubitAxesSignedNormQuadraticBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0b935b5d2d2065c27feb044edec5c8cf601bbb752362527d0084bd6bebec411d",
+      "source": {
+        "revision": "eb68d319f8416509f52ff8a3c4761bba0cdb05f0",
+        "path": "README.md",
+        "sha256": "2961fc57eb9a5b186b46072760139fb1ba05054b49a5e0490551694e560e8e9e",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Theorem 5.3, equation 5.8, page 17",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every family of six vectors satisfies $2L^2+3Q\\le9M^2$.",
+          "title": "Quadratic signed-sum bound for six Bloch vectors",
+          "value": "Compared with the total-length bound alone, this inequality measures the contribution from the sum of squared lengths."
+        },
+        "zh": {
+          "statement": "任意六个向量都满足 $2L^2+3Q\\le9M^2$。",
+          "title": "六个布洛赫向量的带符号和二次界",
+          "value": "在总长度之外纳入长度平方和，从而约束任意六向量的最大带符号和。"
+        }
+      }
+    }
+  }
 }
